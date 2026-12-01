@@ -45,3 +45,4 @@ Optional extension only: compare observed rate with the approximation (1 - exp(-
 ## Assembly
 
 Each author completes their section and citations in the shared Google Doc. Dem combines the sections. Jacob, as the final-section owner, standardizes headings, font, spacing, captions, and references and checks the 8-page limit. Authors fix their own content after review. Dem handles final checks and exports. Save the final DOCX and PDF in paper/. Check page count in the exported PDF. Use one consistent citation style and cite factual sources, reused illustrations, and any borrowed code. Keep raw results in results/ so claims can be checked.
+

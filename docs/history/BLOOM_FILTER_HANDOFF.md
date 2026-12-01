@@ -32,3 +32,4 @@ Renee's unchanged demo ran successfully with 1000 draws, 637 distinct values, pr
 The current demo correctly uses inclusive randint bounds, seed 42, and an exact set difference to choose an absent value. It remains compatible with this module. To finish issue #2, it still needs generate_numbers(count=1000, seed=42), saved numbers/output files, and human-readable "possibly present"/"definitely absent" labels with exact membership. Keep a main guard so importing the future generator does not execute the demo. No changes to Renee's demo have been made here.
 
 The shared paper was blank when opened for Sprint 2, so Renee's written method section was not available for review. Review it after she adds it. Jacob's independent peer review and an actual group walkthrough remain human follow-up items; this document provides the interface and explanation for that handoff.
+

@@ -42,3 +42,4 @@ Use the existing code and one shared set of results. Focus remaining work on wri
 - [ ] I joined the timed group rehearsal (target about 12 minutes; maximum 15).
 
 Dem combines and performs final testing/exports. Jacob formats after combining. Renee and Jacob remain responsible for completing their own paper sections and slide templates.
+

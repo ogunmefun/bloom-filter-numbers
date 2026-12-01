@@ -60,3 +60,4 @@ Edit your assigned sections/slides. Use comments or suggestions for a teammate's
 - [ ] Each issue checklist is complete and peer-reviewed before closing.
 - [ ] All required files are uploaded and easy to find.
 - [ ] Submit through the instructor's required channel; a GitHub upload alone may not count as course submission.
+

@@ -44,3 +44,4 @@ python experiments.py --output-dir verification-output
 Do not commit `verification-output/`. The Actions workflow runs on code/result changes and pull requests, and can also be started manually. Its artifacts expire after 30 days; the committed canonical CSV remains available.
 
 [Everyone's next-step checklist](NEXT_STEPS.md)
+
